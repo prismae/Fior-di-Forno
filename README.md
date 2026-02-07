@@ -57,5 +57,3 @@ Demonstrar habilidades em desenvolvimento front-end, incluindo:
 Gabriel Tavares
 Desenvolvedor Front-End
 Projeto desenvolvido para portfólio
-
----
