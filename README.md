@@ -50,7 +50,7 @@ Demonstrar habilidades em desenvolvimento front-end, incluindo:
    ```bash
    git clone https://github.com/seu-usuario/fior-di-forno.git
 
---
+---
 
 ## 📌 Autor
 
@@ -58,4 +58,4 @@ Gabriel Tavares
 Desenvolvedor Front-End
 Projeto desenvolvido para portfólio
 
---
+---
